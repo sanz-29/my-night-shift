@@ -1,0 +1,12 @@
+[
+  {
+    "key": "local-hygiene-1797868968545",
+    "rule": "comment-cleanup",
+    "severity": "INFO",
+    "component": "sanz-29_my-night-shift:README.md",
+    "file": "README.md",
+    "message": "Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).",
+    "line": 1,
+    "status": "pending"
+  }
+]

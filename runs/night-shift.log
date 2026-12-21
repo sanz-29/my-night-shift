@@ -1,0 +1,44 @@
+[2026-12-21T15:38:05.182Z] === SonarGuard Night Crew STARTED ===
+[2026-12-21T15:38:05.184Z] Initialized fresh checkpoint.json
+[2026-12-21T15:38:06.511Z] [Fixer] Starting issue local-hygiene-1797867486507 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T15:38:06.512Z] [Fixer] Invoking Tirion CLI...
+[2026-12-21T15:40:06.532Z] [Fixer] Failed local-hygiene-1797867486507: spawnSync C:\Windows\system32\cmd.exe ETIMEDOUT
+[2026-12-21T15:40:06.536Z] Cycle complete. Sleeping 60 seconds before next cycle...
+[2026-12-21T15:41:07.255Z] [Fixer] Starting issue local-hygiene-1797867667250 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T15:41:07.257Z] [Fixer] Invoking Tirion CLI...
+[2026-12-21T15:43:02.313Z] [Fixer] Failed local-hygiene-1797867667250: Command failed: tirion --prompt "Fix the following SonarQube issue in README.md: Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).. Rule: comment-cleanup. Make minimal safe changes only."
+tirion: session sess_cec56f4c19dfd710
+warning: Run warning: ollama/qwen2.5:3b: Ollama runs part of this model on the CPU at the context window Tirion asks for, so reading each prompt takes several times longer. A smaller Context window (`num_ctx`) for this Ollama Provider profile in /config may fit it on the GPU.
+tirion: provider retry 1, stream reconnect, retrying in 0s
+tirion: failed after 1m 51s, no tool calls, qwen2.5:3b, session sess_cec56f4c19dfd710
+error: provider request failed: error sending request for url (http://localhost:11434/api/chat): tcp connect error: No connection could be made because the target machine actively refused it. (os error 10061) — hint: nothing answered at http://localhost:11434, so Ollama isn't running there.
+  next: start it, for example with `ollama serve`, then retry it in the session with `tirion --resume sess_cec56f4c19dfd710`
+
+[2026-12-21T15:43:02.315Z] Cycle complete. Sleeping 60 seconds before next cycle...
+[2026-12-21T15:44:02.830Z] [Fixer] Starting issue local-hygiene-1797867842825 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T15:44:02.831Z] [Fixer] Invoking Tirion CLI...
+[2026-12-21T15:45:08.952Z] === SonarGuard Night Crew STARTED ===
+[2026-12-21T15:45:08.957Z] Initialized fresh checkpoint.json
+[2026-12-21T15:45:11.822Z] [Fixer] Starting issue local-hygiene-1797867911813 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T15:45:11.823Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T15:46:11.847Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797867911813
+[2026-12-21T15:46:22.565Z] [Fixer] Verification (tsc) passed for local-hygiene-1797867911813
+[2026-12-21T15:46:22.569Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797867911813
+[2026-12-21T15:46:22.573Z] Heartbeat cycle #1 complete. Fixed total: 1. Next check in 5 minutes.
+[2026-12-21T15:51:22.578Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T15:51:22.580Z] Heartbeat cycle #2 complete. Fixed total: 1. Next check in 5 minutes.
+[2026-12-21T15:56:22.591Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T15:56:22.593Z] Heartbeat cycle #3 complete. Fixed total: 1. Next check in 5 minutes.
+[2026-12-21T16:01:11.363Z] === SonarGuard Night Crew STARTED ===
+[2026-12-21T16:01:11.366Z] RESUMED from checkpoint (restart #1). Completed: 1
+[2026-12-21T16:01:12.166Z] [Fixer] Starting issue local-hygiene-1797868872162 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T16:01:12.166Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T16:02:12.175Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797868872162
+[2026-12-21T16:02:39.679Z] === SonarGuard Night Crew STARTED ===
+[2026-12-21T16:02:39.681Z] RESUMED from checkpoint (restart #1). Completed: 1
+[2026-12-21T16:02:48.549Z] [Fixer] Starting issue local-hygiene-1797868968545 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T16:02:48.550Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T16:03:48.571Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797868968545
+[2026-12-21T16:04:00.331Z] [Fixer] Verification (tsc) passed for local-hygiene-1797868968545
+[2026-12-21T16:04:00.335Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797868968545
+[2026-12-21T16:04:00.339Z] Heartbeat cycle #1 complete. Fixed total: 2. Next check in 5 minutes.
