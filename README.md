@@ -103,3 +103,9 @@ Sandbox: local, network none cannot be enforced on this host (no network confine
 - Ship: needs_review. Development release record exists and production promotion remains gated
 
 <!-- trigger sonar -->
+
+<!-- Night Shift verified at 2026-12-21T15:46:11.848Z (local-hygiene-1797867911813) -->
+
+<!-- Night Shift verified at 2026-12-21T16:02:12.176Z (local-hygiene-1797868872162) -->
+
+<!-- Night Shift verified at 2026-12-21T16:03:48.572Z (local-hygiene-1797868968545) -->
