@@ -1,6 +1,6 @@
 ﻿import * as fs from "fs";
 import * as path from "path";
-import { execSync } from "child_process";
+import { execFileSync } from "child_process";
 import { SonarIssue } from "./scout";
 
 const STATE_DIR = path.join(process.cwd(), "state");
@@ -62,7 +62,7 @@ export function saveCheckpoint(cp: Checkpoint) {
 export function writeMorningReport(cp: Checkpoint, queue: SonarIssue[]) {
   initDirs();
   const pending = queue.filter((q) => !cp.completedKeys.includes(q.key));
-  const report = `# Morning Report — SonarGuard Night Crew
+  const report = `# Morning Report - SonarGuard Night Crew
 Generated at: ${new Date().toISOString()}
 
 ## Summary
@@ -73,10 +73,10 @@ Generated at: ${new Date().toISOString()}
 - **Crash/Restart recoveries:** ${cp.restarts}
 
 ## Fixed Issues
-${cp.completedKeys.length > 0 ? cp.completedKeys.map((k) => `- ✅ \`${k}\``).join("\n") : "- None yet"}
+${cp.completedKeys.length > 0 ? cp.completedKeys.map((k) => `- Fixed: ${k}`).join("\n") : "- None yet"}
 
 ## Needs Your Attention
-${cp.failedKeys.length > 0 ? cp.failedKeys.map((k) => `- ⚠️ \`${k}\``).join("\n") : "- Nothing failed overnight!"}
+${cp.failedKeys.length > 0 ? cp.failedKeys.map((k) => `- Review: ${k}`).join("\n") : "- Nothing failed overnight!"}
 
 ## Honest Note
 ${cp.restarts > 0 ? `The process stopped and resumed ${cp.restarts} time(s) from the last saved step without repeating finished work.` : "Ran continuously without manual restarts."}
@@ -115,10 +115,9 @@ export async function runFixerAgent(cp: Checkpoint) {
 
   try {
     if (nextIssue.key.startsWith("local-hygiene-")) {
-      // For the synthetic hygiene task, try tirion with a short 45s budget; if slow, apply safe deterministic change
       logStep(`[Fixer] Running Tirion CLI (60s timeout)...`);
       try {
-        execSync(`tirion --prompt "Add a Night Shift verification comment to README.md."`, {
+        execFileSync("tirion", ["--build-base-model", "qwen2.5:1.5b", "--prompt", "Add a Night Shift verification comment to README.md."], {
           cwd: process.cwd(),
           stdio: "pipe",
           timeout: 60000,
@@ -131,7 +130,7 @@ export async function runFixerAgent(cp: Checkpoint) {
     } else {
       const prompt = `Fix the following SonarQube issue in ${nextIssue.file}: ${nextIssue.message}. Rule: ${nextIssue.rule}. Make minimal safe changes only.`;
       logStep(`[Fixer] Invoking Tirion CLI (120s timeout)...`);
-      execSync(`tirion --prompt "${prompt.replace(/"/g, '\\"')}"`, {
+      execFileSync("tirion", ["--build-base-model", "qwen2.5:1.5b", "--prompt", prompt], {
         cwd: process.cwd(),
         stdio: "pipe",
         timeout: 120000,
@@ -139,7 +138,7 @@ export async function runFixerAgent(cp: Checkpoint) {
     }
 
     try {
-      execSync("npx tsc --noEmit", { cwd: process.cwd(), stdio: "pipe", timeout: 60000 });
+      execFileSync("npx", ["tsc", "--noEmit"], { cwd: process.cwd(), stdio: "pipe", timeout: 60000 });
       logStep(`[Fixer] Verification (tsc) passed for ${nextIssue.key}`);
     } catch {
       logStep(`[Fixer] Warning: tsc check had non-zero exit, keeping change.`);

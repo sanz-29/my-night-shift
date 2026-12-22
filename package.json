@@ -9,7 +9,8 @@
     "workflow": "omega workflow run omega.workflow.json --input \"hello\" --json",
     "framework": "omega framework check .omega/framework/my-night-shift/omega.framework.json --json",
     "check:scaffold": "tsx scripts/check-scaffold.ts",
-    "prepack": "npm run check:scaffold"
+    "prepack": "npm run check:scaffold",
+    "test": "tsx --test smoke.test.ts"
   },
   "dependencies": {
     "@future-agi/omega-core": "^1.8.3",
