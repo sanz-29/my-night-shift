@@ -1,4 +1,4 @@
-﻿name: Build
+name: Build
 on:
   push:
     branches:
@@ -29,5 +29,9 @@ jobs:
           restore-keys: ${{ runner.os }}-sonar
       - name: SonarQube Scan
         uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16
+        with:
+          args: >
+            -Dsonar.projectKey=sanz-29_my-night-shift
+            -Dsonar.organization=sanz-29
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
