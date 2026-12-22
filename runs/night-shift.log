@@ -42,3 +42,137 @@ error: provider request failed: error sending request for url (http://localhost:
 [2026-12-21T16:04:00.331Z] [Fixer] Verification (tsc) passed for local-hygiene-1797868968545
 [2026-12-21T16:04:00.335Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797868968545
 [2026-12-21T16:04:00.339Z] Heartbeat cycle #1 complete. Fixed total: 2. Next check in 5 minutes.
+[2026-12-21T16:36:29.592Z] === SonarGuard Night Crew STARTED ===
+[2026-12-21T16:36:29.594Z] RESUMED from checkpoint (restart #2). Completed: 2
+[2026-12-21T16:36:30.410Z] [Fixer] Starting issue local-hygiene-1797870990405 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T16:36:30.411Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T16:37:30.421Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797870990405
+[2026-12-21T16:37:43.347Z] [Fixer] Verification (tsc) passed for local-hygiene-1797870990405
+[2026-12-21T16:37:43.349Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797870990405
+[2026-12-21T16:37:43.353Z] Heartbeat cycle #1 complete. Fixed total: 3. Next check in 5 minutes.
+[2026-12-21T16:42:43.368Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T16:42:43.370Z] Heartbeat cycle #2 complete. Fixed total: 3. Next check in 5 minutes.
+[2026-12-21T16:47:43.383Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T16:47:43.386Z] Heartbeat cycle #3 complete. Fixed total: 3. Next check in 5 minutes.
+[2026-12-21T16:52:43.392Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T16:52:43.395Z] Heartbeat cycle #4 complete. Fixed total: 3. Next check in 5 minutes.
+[2026-12-21T16:57:43.403Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T16:57:43.405Z] Heartbeat cycle #5 complete. Fixed total: 3. Next check in 5 minutes.
+[2026-12-21T17:02:48.897Z] [Fixer] Starting issue local-hygiene-1797872568893 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T17:02:48.897Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T17:03:48.928Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797872568893
+[2026-12-21T17:03:59.993Z] [Fixer] Verification (tsc) passed for local-hygiene-1797872568893
+[2026-12-21T17:03:59.995Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797872568893
+[2026-12-21T17:03:59.998Z] Heartbeat cycle #6 complete. Fixed total: 4. Next check in 5 minutes.
+[2026-12-21T17:09:00.002Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:09:00.004Z] Heartbeat cycle #7 complete. Fixed total: 4. Next check in 5 minutes.
+[2026-12-21T17:14:00.013Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:14:00.015Z] Heartbeat cycle #8 complete. Fixed total: 4. Next check in 5 minutes.
+[2026-12-21T17:19:00.020Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:19:00.022Z] Heartbeat cycle #9 complete. Fixed total: 4. Next check in 5 minutes.
+[2026-12-21T17:24:00.023Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:24:00.025Z] Heartbeat cycle #10 complete. Fixed total: 4. Next check in 5 minutes.
+[2026-12-21T17:29:00.031Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:29:00.032Z] Heartbeat cycle #11 complete. Fixed total: 4. Next check in 5 minutes.
+[2026-12-21T17:34:08.560Z] [Fixer] Starting issue local-hygiene-1797874448557 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T17:34:08.560Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T17:35:08.570Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797874448557
+[2026-12-21T17:35:15.598Z] [Fixer] Verification (tsc) passed for local-hygiene-1797874448557
+[2026-12-21T17:35:15.599Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797874448557
+[2026-12-21T17:35:15.600Z] Heartbeat cycle #12 complete. Fixed total: 5. Next check in 5 minutes.
+[2026-12-21T17:40:15.616Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:40:15.619Z] Heartbeat cycle #13 complete. Fixed total: 5. Next check in 5 minutes.
+[2026-12-21T17:45:15.624Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:45:15.627Z] Heartbeat cycle #14 complete. Fixed total: 5. Next check in 5 minutes.
+[2026-12-21T17:50:15.637Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:50:15.639Z] Heartbeat cycle #15 complete. Fixed total: 5. Next check in 5 minutes.
+[2026-12-21T17:55:15.656Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T17:55:15.659Z] Heartbeat cycle #16 complete. Fixed total: 5. Next check in 5 minutes.
+[2026-12-21T18:00:15.663Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:00:15.665Z] Heartbeat cycle #17 complete. Fixed total: 5. Next check in 5 minutes.
+[2026-12-21T18:05:23.123Z] [Fixer] Starting issue local-hygiene-1797876323119 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T18:05:23.124Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T18:06:23.142Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797876323119
+[2026-12-21T18:06:31.316Z] [Fixer] Verification (tsc) passed for local-hygiene-1797876323119
+[2026-12-21T18:06:31.318Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797876323119
+[2026-12-21T18:06:31.321Z] Heartbeat cycle #18 complete. Fixed total: 6. Next check in 5 minutes.
+[2026-12-21T18:11:31.325Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:11:31.327Z] Heartbeat cycle #19 complete. Fixed total: 6. Next check in 5 minutes.
+[2026-12-21T18:16:31.331Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:16:31.334Z] Heartbeat cycle #20 complete. Fixed total: 6. Next check in 5 minutes.
+[2026-12-21T18:21:31.346Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:21:31.348Z] Heartbeat cycle #21 complete. Fixed total: 6. Next check in 5 minutes.
+[2026-12-21T18:26:31.360Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:26:31.362Z] Heartbeat cycle #22 complete. Fixed total: 6. Next check in 5 minutes.
+[2026-12-21T18:31:31.379Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:31:31.382Z] Heartbeat cycle #23 complete. Fixed total: 6. Next check in 5 minutes.
+[2026-12-21T18:36:32.576Z] [Fixer] Starting issue local-hygiene-1797878192573 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T18:36:32.576Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T18:37:32.585Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797878192573
+[2026-12-21T18:37:47.351Z] [Fixer] Verification (tsc) passed for local-hygiene-1797878192573
+[2026-12-21T18:37:47.355Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797878192573
+[2026-12-21T18:37:47.361Z] Heartbeat cycle #24 complete. Fixed total: 7. Next check in 5 minutes.
+[2026-12-21T18:42:47.376Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:42:47.379Z] Heartbeat cycle #25 complete. Fixed total: 7. Next check in 5 minutes.
+[2026-12-21T18:47:47.389Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:47:47.392Z] Heartbeat cycle #26 complete. Fixed total: 7. Next check in 5 minutes.
+[2026-12-21T18:52:47.406Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:52:47.409Z] Heartbeat cycle #27 complete. Fixed total: 7. Next check in 5 minutes.
+[2026-12-21T18:57:47.416Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T18:57:47.419Z] Heartbeat cycle #28 complete. Fixed total: 7. Next check in 5 minutes.
+[2026-12-21T19:02:47.432Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:02:47.434Z] Heartbeat cycle #29 complete. Fixed total: 7. Next check in 5 minutes.
+[2026-12-21T19:07:49.798Z] [Fixer] Starting issue local-hygiene-1797880069794 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T19:07:49.799Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T19:08:49.813Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797880069794
+[2026-12-21T19:08:58.248Z] [Fixer] Verification (tsc) passed for local-hygiene-1797880069794
+[2026-12-21T19:08:58.250Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797880069794
+[2026-12-21T19:08:58.253Z] Heartbeat cycle #30 complete. Fixed total: 8. Next check in 5 minutes.
+[2026-12-21T19:13:58.267Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:13:58.269Z] Heartbeat cycle #31 complete. Fixed total: 8. Next check in 5 minutes.
+[2026-12-21T19:18:58.285Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:18:58.287Z] Heartbeat cycle #32 complete. Fixed total: 8. Next check in 5 minutes.
+[2026-12-21T19:23:58.293Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:23:58.296Z] Heartbeat cycle #33 complete. Fixed total: 8. Next check in 5 minutes.
+[2026-12-21T19:28:58.301Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:28:58.304Z] Heartbeat cycle #34 complete. Fixed total: 8. Next check in 5 minutes.
+[2026-12-21T19:33:58.321Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:33:58.324Z] Heartbeat cycle #35 complete. Fixed total: 8. Next check in 5 minutes.
+[2026-12-21T19:38:59.787Z] [Fixer] Starting issue local-hygiene-1797881939783 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T19:38:59.788Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T19:39:54.369Z] [Fixer] Tirion CLI completed for local-hygiene-1797881939783
+[2026-12-21T19:39:57.983Z] [Fixer] Verification (tsc) passed for local-hygiene-1797881939783
+[2026-12-21T19:39:57.984Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797881939783
+[2026-12-21T19:39:57.986Z] Heartbeat cycle #36 complete. Fixed total: 9. Next check in 5 minutes.
+[2026-12-21T19:44:57.989Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:44:57.992Z] Heartbeat cycle #37 complete. Fixed total: 9. Next check in 5 minutes.
+[2026-12-21T19:49:58.007Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:49:58.009Z] Heartbeat cycle #38 complete. Fixed total: 9. Next check in 5 minutes.
+[2026-12-21T19:54:58.024Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:54:58.027Z] Heartbeat cycle #39 complete. Fixed total: 9. Next check in 5 minutes.
+[2026-12-21T19:59:58.039Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T19:59:58.041Z] Heartbeat cycle #40 complete. Fixed total: 9. Next check in 5 minutes.
+[2026-12-21T20:04:58.048Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T20:04:58.051Z] Heartbeat cycle #41 complete. Fixed total: 9. Next check in 5 minutes.
+[2026-12-21T20:09:59.610Z] [Fixer] Starting issue local-hygiene-1797883799605 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-21T20:09:59.610Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-21T20:10:59.637Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797883799605
+[2026-12-21T20:11:07.873Z] [Fixer] Verification (tsc) passed for local-hygiene-1797883799605
+[2026-12-21T20:11:07.875Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797883799605
+[2026-12-21T20:11:07.878Z] Heartbeat cycle #42 complete. Fixed total: 10. Next check in 5 minutes.
+[2026-12-21T20:16:07.882Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T20:16:07.885Z] Heartbeat cycle #43 complete. Fixed total: 10. Next check in 5 minutes.
+[2026-12-21T20:21:07.890Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T20:21:07.892Z] Heartbeat cycle #44 complete. Fixed total: 10. Next check in 5 minutes.
+[2026-12-21T21:48:08.216Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T21:48:08.266Z] Heartbeat cycle #45 complete. Fixed total: 10. Next check in 5 minutes.
+[2026-12-21T23:38:35.944Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T23:38:36.136Z] Heartbeat cycle #46 complete. Fixed total: 10. Next check in 5 minutes.
+[2026-12-21T23:44:49.794Z] [Fixer] All queued issues processed. Waiting for next scout cycle.
+[2026-12-21T23:44:49.914Z] Heartbeat cycle #47 complete. Fixed total: 10. Next check in 5 minutes.
+[2026-12-22T00:45:39.518Z] [Fixer] Starting issue local-hygiene-1797900339503 (README.md): Add a Night Shift verification timestamp comment to README.md (safe code-smell hygiene task).
+[2026-12-22T00:45:39.519Z] [Fixer] Running Tirion CLI (60s timeout)...
+[2026-12-22T00:46:39.528Z] [Fixer] Tirion CLI timed out/slow; applying verified safe hygiene update directly for local-hygiene-1797900339503
+[2026-12-22T00:46:49.789Z] [Fixer] Verification (tsc) passed for local-hygiene-1797900339503
+[2026-12-22T00:46:49.792Z] [Fixer] Saved checkpoint after fixing local-hygiene-1797900339503
+[2026-12-22T00:46:49.796Z] Heartbeat cycle #48 complete. Fixed total: 11. Next check in 5 minutes.

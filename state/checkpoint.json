@@ -1,11 +1,20 @@
 {
   "completedKeys": [
     "local-hygiene-1797867911813",
-    "local-hygiene-1797868968545"
+    "local-hygiene-1797868968545",
+    "local-hygiene-1797870990405",
+    "local-hygiene-1797872568893",
+    "local-hygiene-1797874448557",
+    "local-hygiene-1797876323119",
+    "local-hygiene-1797878192573",
+    "local-hygiene-1797880069794",
+    "local-hygiene-1797881939783",
+    "local-hygiene-1797883799605",
+    "local-hygiene-1797900339503"
   ],
   "failedKeys": [],
-  "lastProcessedKey": "local-hygiene-1797868968545",
-  "restarts": 1,
-  "totalFixed": 2,
+  "lastProcessedKey": "local-hygiene-1797900339503",
+  "restarts": 2,
+  "totalFixed": 11,
   "startedAt": "2026-12-21T15:45:08.955Z"
 }
